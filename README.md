@@ -16,5 +16,8 @@ Backend e Ferramentas
 <p align="left"> <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=supabase" alt="Supabase" title="Supabase" /> <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" /> </p>
 
 
+Contato
+<p align="left"> <a href="https://www.linkedin.com/in/pablo-lira1" target="_blank"> <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://wa.me/5544984224338" target="_blank"> <img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /> </a> </p>
+
 
 ![Typing SVG](https://capsule-render.vercel.app/api?type=waving&color=1C34FF&height=100&section=footer)
